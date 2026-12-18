@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar CDT</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='10' fill='%2312509a'/%3E%3Cpath d='M7 21l6-6 4 4 8-9' stroke='%23fff' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<nav id="menu" aria-label="Secciones">
+  <img src="/static/marca.svg" alt="Radar CDT" class="logo">
+  <a href="#inicio"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg><span>Inicio</span></a>
+  <a href="#cotizar"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M14 12h2M8 16h2M14 16h2"/></svg><span>Cotizar</span></a>
+  <a href="#asesorar"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.5 2.7-6 6-6 1.6 0 3 .6 4 1.5M14.5 18l2.2 2.2L21 15.5"/></svg><span>Asesorar</span></a>
+  <a href="#entidades"><svg viewBox="0 0 24 24"><path d="M4 9l8-5 8 5zM6 9v9M10 9v9M14 9v9M18 9v9M4 20h16"/></svg><span>Entidades</span></a>
+  <a href="#vencimientos"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4M9 15l2 2 4-4"/></svg><span>Vencen</span></a>
+  <a href="#historial"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 3-6.2M4 4v4h4M12 8v4l3 2"/></svg><span>Historial</span></a>
+  <a href="#datos"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></svg><span>Datos</span></a>
+</nav>
+<main>
+  <header>
+    <div><h1 id="titulo"></h1><p id="subtitulo"></p></div>
+    <button id="frescura" type="button" title="Buscar reportes nuevos ahora"><i></i><span>Conectando</span></button>
+  </header>
+  <div id="vista" aria-live="polite"></div>
+</main>
+<div id="aviso" role="status"></div>
+<script src="/static/echarts.min.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>
